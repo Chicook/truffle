@@ -21,9 +21,9 @@
     "lib": "lib"
   },
   "scripts": {
-    "build": "run-s build:compile build:copyfiles",
-    "build:compile": "tsc",
-    "build:copyfiles": "copyfiles -f lib/sandboxGlobalContextTypes.ts dist",
+    "build": "node init && run-s build:compile build:copyfiles",
+    "build:compile": "node init && tsc",
+    "build:copyfiles": "node init && copyfiles -f lib/sandboxGlobalContextTypes.ts dist",
     "prepare": "yarn build",
     "test": "mocha --require ts-node/register --extension ts,js"
   },

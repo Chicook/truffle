@@ -14,7 +14,7 @@
   "version": "0.9.4",
   "main": "dist/src/index.js",
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "prepare": "yarn build",
     "test": "mocha -r ts-node/register test/*.ts",
     "watch": "tsc -w"

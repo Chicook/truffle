@@ -4,7 +4,7 @@
   "description": "Client library for accessing the truffle dashboard's message bus",
   "main": "dist/index.js",
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "prepare": "yarn build"
   },
   "license": "MIT",

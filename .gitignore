@@ -3,7 +3,6 @@ lerna-debug.log
 packages/**/node_modules
 node_modules
 yarn-error.log
-.vscode
 .idea
 .DS_Store
 Thumbs.db
@@ -25,10 +24,10 @@ packages/debugger/.tmp
 packages/contract/browser-dist
 
 # python virtual environments
-.env
 .venv
 env/
 venv/
 ENV/
 env.bak/
 venv.bak/
+config.bat

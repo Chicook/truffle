@@ -15,7 +15,7 @@
   "version": "6.0.68",
   "main": "dist/index.js",
   "scripts": {
-    "build": "ttsc",
+    "build": "node init && ttsc",
     "prepare": "yarn build"
   },
   "dependencies": {

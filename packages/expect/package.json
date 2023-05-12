@@ -18,8 +18,8 @@
     "dist"
   ],
   "scripts": {
-    "build": "yarn build:dist",
-    "build:dist": "ttsc",
+    "build": "node init && yarn build:dist",
+    "build:dist": "node init && ttsc",
     "clean": "rm -rf ./dist",
     "prepare": "yarn build",
     "test": "yarn test:types && yarn test:code",

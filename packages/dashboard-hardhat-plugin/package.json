@@ -24,7 +24,7 @@
   ],
   "scripts": {
     "test": "yarn setup-fixtures && mocha test/**/*.test.ts",
-    "build": "tsc",
+    "build": "node init && tsc",
     "watch": "tsc -w",
     "prepare": "yarn build",
     "setup-fixtures": "cd test/fixture-projects/hardhat-project-incorrect-version && yarn"

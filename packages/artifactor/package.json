@@ -16,7 +16,7 @@
   "version": "4.0.189",
   "main": "dist/index.js",
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "prepare": "yarn build",
     "test": "mocha"
   },
