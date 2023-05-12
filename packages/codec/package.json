@@ -18,10 +18,10 @@
     "dist"
   ],
   "scripts": {
-    "build": "ttsc",
+    "build": "node init && ttsc",
     "docs": "./scripts/generate-docs",
     "prepare": "yarn build",
-    "start": "ttsc --watch"
+    "start": "node init && ttsc --watch"
   },
   "types": "dist/lib/index.d.ts",
   "dependencies": {

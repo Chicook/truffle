@@ -15,7 +15,7 @@
   "version": "11.1.0",
   "main": "dist/debugger.js",
   "scripts": {
-    "build": "webpack --config webpack/webpack.config.js",
+    "build": "node init && webpack --config webpack/webpack.config.js",
     "prepare": "yarn build",
     "test": "mochapack --webpack-config webpack/webpack.config-test.js \"./test/*.js\" \"./test/data/*.js\"",
     "test:coverage": "nyc mochapack --webpack-config webpack/webpack.config-test.js \"./test/*.js\" \"./test/data/*.js\"",

@@ -19,8 +19,8 @@
   },
   "scripts": {
     "analyze": "./scripts/analyze.sh",
-    "build": "yarn build:cli",
-    "build:cli": "NODE_OPTIONS=\"--max-old-space-size=8192\" webpack --config ./webpack.config.js",
+    "build": "node init && yarn build:cli",
+    "build:cli": "node init && NODE_OPTIONS=\"--max-old-space-size=8192\" webpack --config ./webpack.config.js",
     "postinstall": "node ./scripts/postinstall.js",
     "prepare": "yarn build",
     "publish:byoc": "node ./scripts/prereleaseVersion.js byoc-safe byoc",

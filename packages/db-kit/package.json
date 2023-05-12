@@ -24,9 +24,9 @@
     "dist": "dist"
   },
   "scripts": {
-    "build": "yarn build:dist && yarn build:docs",
-    "build:dist": "ttsc",
-    "build:docs": "typedoc",
+    "build": "node init && yarn build:dist && yarn build:docs",
+    "build:dist": "node init && ttsc",
+    "build:docs": "node init && typedoc",
     "clean": "rm -rf ./dist",
     "madge": "madge ./src/index.ts",
     "prepare": "yarn build",

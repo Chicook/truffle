@@ -15,7 +15,7 @@
   "version": "2.1.76",
   "main": "dist/box.js",
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "prepare": "yarn build",
     "test": "mocha --timeout 10000"
   },

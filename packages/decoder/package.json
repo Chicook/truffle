@@ -18,9 +18,9 @@
     "lib": "lib"
   },
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "prepare": "yarn build",
-    "start": "tsc --watch",
+    "start": "node init && tsc --watch",
     "test": "mocha --exit ./test/current/test/* ./test/legacy/test/* ./test/ens/test/*"
   },
   "types": "dist/index.d.ts",

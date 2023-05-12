@@ -16,7 +16,7 @@
   "version": "0.1.27",
   "main": "dist/index.js",
   "scripts": {
-    "build": "ttsc",
+    "build": "node init && ttsc",
     "prepare": "yarn build",
     "test": "./scripts/test.sh"
   },

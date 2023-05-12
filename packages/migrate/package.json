@@ -15,7 +15,7 @@
   "version": "3.3.36",
   "main": "dist/src/index.js",
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "prepare": "yarn build",
     "test": "mocha -r ts-node/register ./test/* ./test/**/*"
   },
